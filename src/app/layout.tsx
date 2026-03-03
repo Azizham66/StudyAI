@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "StudyAI - AI Flashcard Generator",
   description: "Transform your PDFs into interactive flashcards, quizzes, and notes using Google's Gemini AI.",
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
