@@ -1,6 +1,17 @@
 {
   "name": "ai-flashcard-generator",
   "version": "0.1.0",
+  "description": "AI-powered study tool to generate flashcards, quizzes, and notes from PDF files using Google Gemini.",
+  "author": "Abdulaziz Hamzah",
+  "license": "GPL-3.0-only",
+  "keywords": [
+    "nextjs",
+    "ai",
+    "gemini",
+    "flashcards",
+    "study-tool",
+    "education"
+  ],
   "private": true,
   "scripts": {
     "dev": "next dev",
